@@ -1,10 +1,10 @@
 # The Countertop Avalanche
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
-![wordless](https://img.shields.io/badge/image-wordless-green)
-![python](https://img.shields.io/badge/python-3.13-yellow)
+[![make.fun · u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a](https://make.fun/badge/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a.svg)](https://make.fun/bounty/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a)
+[![rank](https://make.fun/badge/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a/hioraeriska/guard-dog-snack-heist-v3/rank.svg)](https://make.fun/bounty/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a)
+[![reward](https://make.fun/badge/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a/hioraeriska/guard-dog-snack-heist-v3/reward.svg)](https://make.fun/bounty/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a)
 
-A wordless comedy image entry for make.fun: a proud guard dog tips the
+A wordless comedy image entry for [make.fun](https://make.fun/bounty/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a): a proud guard dog tips the
 whole kitchen counter into a snack avalanche while a tiny raccoon surfs
 a cookie down into the loot sack.
 
